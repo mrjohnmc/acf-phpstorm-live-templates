@@ -1,0 +1,424 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<templateSet group="acf">
+
+    <template
+            name="acfcb"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'checkbox',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'default_value' =&gt; '',&#10;&#09;'choices' =&gt; [&#10;&#09;&#09;'red'&#09;=&gt; 'Red'&#10;&#09;],&#09;&#10;&#09;'layout' =&gt; 'vertical',&#10;]"
+            description="ACF checkbox field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acfem"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'email',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'default_value' =&gt; '',&#10;&#09;'placeholder' =&gt; '',&#10;&#09;'prepend' =&gt; '',&#10;&#09;'append' =&gt; '',&#10;]"
+            description="ACF email field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acffile"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'file',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'default_value' =&gt; '',&#10;&#09;'return_format' =&gt; 'url',&#10;&#09;'preview_size' =&gt; 'thumbnail',&#10;&#09;'library' =&gt; 'all',&#10;&#09;'min_size' =&gt; 0,&#10;&#09;'max_size' =&gt; 0,&#10;&#09;'mime_types' =&gt; '',&#10;]"
+            description="ACF file upload field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acfflex"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;    'name' =&gt; 'name_of_field',&#10;    'type' =&gt; 'flexible_content',&#10;    'instructions' =&gt; '',&#10;    'required' =&gt; 0,&#10;    'conditional_logic' =&gt; 0,&#10;    'wrapper' =&gt; [&#10;        'width' =&gt; '',&#10;        'class' =&gt; '',&#10;        'id' =&gt; '',&#10;    ],&#10;    'button_label' =&gt; 'Add Layout',&#10;    'min' =&gt; 0,&#10;    'max' =&gt; 0,&#10;    'layouts' =&gt; [&#10;        [&#10;            'key' =&gt; 'field_layout_1',&#10;            'name' =&gt; 'layout_1',&#10;            'label' =&gt; 'Layout 1',&#10;            'display' =&gt; 'block',&#10;            'sub_fields' =&gt; [&#10;                /* Add fields here */&#10;            ],&#10;            'min' =&gt; '',&#10;            'max' =&gt; '',&#10;        ],&#10;    ],&#10;]"
+            description="ACF flexible layout field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acfgal"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'gallery',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'default_value' =&gt; '',&#10;&#09;'min' =&gt; 0,&#10;&#09;'max' =&gt; 0,&#10;&#09;'preview_size' =&gt; 'thumbnail',&#10;&#09;'library' =&gt; 'all',&#10;&#09;'min_width' =&gt; 0,&#10;&#09;'min_height' =&gt; 0,&#10;&#09;'min_size' =&gt; 0,&#10;&#09;'max_width' =&gt; 0,&#10;&#09;'max_height' =&gt; 0,&#10;&#09;'max_size' =&gt; 0,&#10;&#09;'mime_types' =&gt; '',&#10;]"
+            description="ACF gallery field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acfgroup"
+            value="[&#10;&#09;&#10;&#09;/* (string) Unique identifier for field group. Must begin with 'group_' */&#10;&#09;'key' =&gt; 'group_name_of_group',&#10;&#09;&#10;&#09;/* (string) Visible in metabox handle */&#10;&#09;'title' =&gt; 'Name of Group',&#10;&#09;&#10;&#09;/* (array) An array of fields */&#10;&#09;'fields' =&gt; [&#10;&#09;    &#10;&#09;],&#10;&#09;&#10;&#09;/* (array) An array containing 'rule groups' where each 'rule group' is an array containing 'rules'. &#10;&#09;Each group is considered an 'or', and each rule is considered an 'and'. */&#10;&#09;'location' =&gt; [&#10;&#09;&#09;[&#10;&#09;&#09;&#09;[&#10;&#09;&#09;&#09;&#09;'param' =&gt; 'post_type',&#10;&#09;&#09;&#09;&#09;'operator' =&gt; '==',&#10;&#09;&#09;&#09;&#09;'value' =&gt; 'post',&#10;&#09;&#09;&#09;],&#10;&#09;&#09;&#09;// add an AND statement&#10;&#09;&#09;&#09;[&#10;&#09;&#09;&#09;],&#10;&#09;&#09;],&#10;&#09;&#09;// add an OR statement&#10;&#09;&#09;[&#10;&#09;&#09;],&#10;&#09;],&#10;&#09;&#10;&#09;/* (int) Field groups are shown in order from lowest to highest. Defaults to 0 */&#10;&#09;'menu_order' =&gt; 0,&#10;&#09;&#10;&#09;/* (string) Determines the position on the edit screen. Defaults to normal. Choices of 'acf_after_title', 'normal' or 'side' */&#10;&#09;'position' =&gt; 'normal',&#10;&#09;&#10;&#09;/* (string) Determines the metabox style. Defaults to 'default'. Choices of 'default' or 'seamless' */&#10;&#09;'style' =&gt; 'default',&#10;&#09;&#10;&#09;/* (string) Determines where field labels are places in relation to fields. Defaults to 'top'. &#10;&#09;Choices of 'top' (Above fields) or 'left' (Beside fields) */&#10;&#09;'label_placement' =&gt; 'left',&#10;&#09;&#10;&#09;/* (string) Determines where field instructions are places in relation to fields. Defaults to 'label'. &#10;&#09;Choices of 'label' (Below labels) or 'field' (Below fields) */&#10;&#09;'instruction_placement' =&gt; 'label',&#10;&#09;&#10;&#09;/* (array) An array of elements to hide on the screen */&#10;&#09;'hide_on_screen' =&gt; [&#10;&#09;],&#10;]"
+            description="ACF group"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acfimg"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'image',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'default_value' =&gt; '',&#10;&#09;'return_format' =&gt; 'id',&#10;&#09;'preview_size' =&gt; 'thumbnail',&#10;&#09;'library' =&gt; 'all',&#10;&#09;'min_width' =&gt; 0,&#10;&#09;'min_height' =&gt; 0,&#10;&#09;'min_size' =&gt; 0,&#10;&#09;'max_width' =&gt; 0,&#10;&#09;'max_height' =&gt; 0,&#10;&#09;'max_size' =&gt; 0,&#10;&#09;'mime_types' =&gt; '',&#10;]"
+            description="ACF image field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acfmsg"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'message',&#10;    'instructions' =&gt; '',&#10;    'required' =&gt; 0,&#10;    'conditional_logic' =&gt; 0,&#10;    'wrapper' =&gt; [&#10;        'width' =&gt; '',&#10;        'class' =&gt; '',&#10;        'id' =&gt; '',&#10;    ],&#10;    'message' =&gt; '',&#10;    'new_lines' =&gt; 'wpautop',&#10;    'esc_html' =&gt; 0,&#10;]"
+            description="ACF message field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acfnf"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'number',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'default_value' =&gt; '',&#10;&#09;'placeholder' =&gt; '',&#10;&#09;'prepend' =&gt; '',&#10;&#09;'append' =&gt; '',&#10;&#09;'min' =&gt; '',&#10;&#09;'max' =&gt; '',&#10;&#09;'step' =&gt; '',&#10;]"
+            description="ACF number field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acfoem"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'oembed',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'default_value' =&gt; '',&#10;&#09;'width' =&gt; '',&#10;&#09;'height' =&gt; '',&#10;]"
+            description="ACF oembed field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acfplink"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'page_link',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'default_value' =&gt; '',&#10;&#09;'post_type' =&gt; '', // uses single 'posttype' or ['posttype', 'posttype'],&#10;&#09;'taxonomy' =&gt; '', // uses single 'taxname' or ['taxname', 'taxname'],&#10;&#09;'allow_null' =&gt; 0,&#10;&#09;'multiple' =&gt; 0,&#10;]"
+            description="ACF page link field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acfpost"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'post_object',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'default_value' =&gt; '',&#10;&#09;'post_type' =&gt; '', // uses single 'posttype' or ['posttype', 'posttype'],&#10;&#09;'taxonomy' =&gt; '', // uses single 'taxname' or ['taxname', 'taxname'],&#10;&#09;'allow_null' =&gt; 0,&#10;&#09;'multiple' =&gt; 0,&#10;&#09;'return_format' =&gt; 'object', // can use id too.&#10;]"
+            description="ACF post object field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acfpw"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'password',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'default_value' =&gt; '',&#10;&#09;'placeholder' =&gt; '',&#10;&#09;'prepend' =&gt; '',&#10;&#09;'append' =&gt; '',&#10;]"
+            description="ACF password field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acfradio"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'radio',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'default_value' =&gt; '',&#10;&#09;'choices' =&gt; [&#10;&#09;&#09;'red'&#09;=&gt; 'Red'&#10;&#09;],&#10;&#09;'other_choice' =&gt; 0,&#10;&#09;'save_other_choice' =&gt; 0,&#10;&#09;'layout' =&gt; 'vertical',&#10;]"
+            description="ACF radio field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acfrel"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'relationship',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'default_value' =&gt; '',&#10;&#09;/* (mixed) Specify an array of post types to filter the available choices. Defaults to '' */&#10;&#09;'post_type' =&gt; '',&#10;&#09;&#10;&#09;/* (mixed) Specify an array of taxonomies to filter the available choices. Defaults to '' */&#10;&#09;'taxonomy' =&gt; '',&#10;&#09;&#10;&#09;/* (array) Specify the available filters used to search for posts.&#10;&#09;Choices of 'search' (Search input], 'post_type' (Post type select) and 'taxonomy' (Taxonomy select) */&#10;&#09;'filters' =&gt; ['search', 'post_type', 'taxonomy'],&#10;&#09;&#10;&#09;/* (array) Specify the visual elements for each post.&#10;&#09;Choices of 'featured_image' (Featured image icon) */&#10;&#09;'elements' =&gt; [],&#10;&#09;&#10;&#09;/* (int) Specify the minimum posts required to be selected. Defaults to 0 */&#10;&#09;'min' =&gt; 0,&#10;&#09;&#10;&#09;/* (int) Specify the maximum posts allowed to be selected. Defaults to 0 */&#10;&#09;'max' =&gt; 0,&#10;&#10;&#09;/* (string) Specify the type of value returned by get_field(). Defaults to 'object'.&#10;&#09;Choices of 'object' (Post object) or 'id' (Post ID) */&#10;&#09;'return_format' =&gt; 'object',&#10;]"
+            description="ACF relationship field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acfrepeater"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'repeater',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'collapsed' =&gt; '',&#10;    'min' =&gt; '',&#10;    'max' =&gt; '',&#10;    'layout' =&gt; 'table', // can use: row, block, table&#10;    'button_label' =&gt; 'Add Row',&#10;    'sub_fields' =&gt; [&#10;        /* Add fields here */&#10;    ],&#10;]"
+            description="ACF repeater field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acfsel"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'select',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'default_value' =&gt; '',&#10;&#09;'choices' =&gt; [&#10;&#09;&#09;'red'&#09;=&gt; 'Red'&#10;&#09;],&#10;&#09;'allow_null' =&gt; 0,&#10;&#09;'multiple' =&gt; 0,&#10;&#09;'ui' =&gt; 0,&#10;&#09;'ajax' =&gt; 0,&#10;&#09;'placeholder' =&gt; '',&#10;]"
+            description="ACF select field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acfta"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'textarea',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'default_value' =&gt; '',&#10;&#09;'placeholder' =&gt; '',&#10;&#09;'maxlength' =&gt; '',&#10;&#09;'rows' =&gt; '',&#10;&#09;'new_lines' =&gt; 'wpautop',&#10;&#09;'readonly' =&gt; 0,&#10;&#09;'disabled' =&gt; 0,&#10;]"
+            description="ACF textarea field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acftab"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'tab',&#10;    'instructions' =&gt; '',&#10;    'required' =&gt; 0,&#10;    'conditional_logic' =&gt; 0,&#10;    'wrapper' =&gt; [&#10;        'width' =&gt; '',&#10;        'class' =&gt; '',&#10;        'id' =&gt; '',&#10;    ],&#10;    'placement' =&gt; 'left',&#10;    'endpoint' =&gt; 0,&#10;]"
+            description="ACF tab field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acftax"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'taxonomy',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'default_value' =&gt; '',&#10;&#09;'taxonomy' =&gt; '', // single taxonomy only.&#10;&#09;'field_type' =&gt; 'select', // can use: checkbox, radio, or multi-select&#10;&#09;'allow_null' =&gt; 0,&#10;&#09;'load_save_terms' &#09;=&gt; 0,&#10;&#09;'return_format'&#09;&#09;=&gt; 'id', // can use 'object' too&#10;&#09;'add_term'&#09;&#09;&#09;=&gt; 0&#10;]"
+            description="ACF taxonomy field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acftext"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'text',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'default_value' =&gt; '',&#10;&#09;'placeholder' =&gt; '',&#10;&#09;'prepend' =&gt; '',&#10;&#09;'append' =&gt; '',&#10;&#09;'maxlength' =&gt; '',&#10;&#09;'readonly' =&gt; 0,&#10;&#09;'disabled' =&gt; 0,&#10;]"
+            description="ACF Text Field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acfbool"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'true_false',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'default_value' =&gt; '',&#10;&#09;'message' =&gt; 'Turn Me On',&#10;]"
+            description="ACF true/false field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acfurl"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'url',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'default_value' =&gt; '',&#10;&#09;'placeholder' =&gt; '',&#10;]"
+            description="ACF URL field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acfuser"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'user',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'default_value' =&gt; '',&#10;&#09;'role' =&gt; [],&#10;&#09;'allow_null' =&gt; 0,&#10;&#09;'multiple' =&gt; 0,&#10;]"
+            description="ACF user field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acfwysiwyg"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'wysiwyg',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'default_value' =&gt; '',&#10;&#09;'tabs' =&gt; 'all',&#10;&#09;'toolbar' =&gt; 'full',&#10;&#09;'media_upload' =&gt; 0,&#10;]"
+            description="ACF WYSIWYG field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acfcolor"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'color_picker',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'default_value' =&gt; '',&#10;]"
+            description="ACF color picker field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true"/>
+        </context>
+    </template>
+
+    <template
+            name="acflink"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'link',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'return_format' =&gt; 'array', // can use: url, id&#10;]"
+            description="ACF link field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true" />
+        </context>
+    </template>
+
+    <template
+            name="acfbtngroup"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'button_group',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'choices' =&gt; [&#10;&#09;&#09;'yes' =&gt; 'Yes',&#10;&#09;&#09;'no' =&gt; 'No',&#10;&#09;],&#10;&#09;'allow_null' =&gt; 0,&#10;&#09;'layout' =&gt; 'horizontal',&#10;&#09;'return_format' =&gt; 'value', // can use: label, array&#10;]"
+            description="ACF button group field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true" />
+        </context>
+    </template>
+
+    <template
+            name="acfrange"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'range',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'default_value' =&gt; '',&#10;&#09;'min' =&gt; 0,&#10;&#09;'max' =&gt; 100,&#10;&#09;'step' =&gt; 1,&#10;]"
+            description="ACF range field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true" />
+        </context>
+    </template>
+
+    <template
+            name="acfgooglemap"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'google_map',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'center' =&gt; [&#10;&#09;&#09;'lat' =&gt; 0,&#10;&#09;&#09;'lng' =&gt; 0,&#10;&#09;],&#10;&#09;'zoom' =&gt; 14,&#10;&#09;'height' =&gt; 400,&#10;]"
+            description="ACF Google Map field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true" />
+        </context>
+    </template>
+
+    <template
+            name="acfdate"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'date_picker',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'display_format' =&gt; 'd/m/Y',&#10;&#09;'return_format' =&gt; 'Y-m-d',&#10;&#09;'first_day' =&gt; 1,&#10;]"
+            description="ACF date picker field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true" />
+        </context>
+    </template>
+
+    <template
+            name="acfdatetime"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'date_time_picker',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'display_format' =&gt; 'd/m/Y g:i a',&#10;&#09;'return_format' =&gt; 'Y-m-d H:i:s',&#10;&#09;'first_day' =&gt; 1,&#10;]"
+            description="ACF date time picker field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true" />
+        </context>
+    </template>
+
+    <template
+            name="acftime"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'time_picker',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'display_format' =&gt; 'g:i a',&#10;&#09;'return_format' =&gt; 'H:i:s',&#10;]"
+            description="ACF time picker field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true" />
+        </context>
+    </template>
+
+    <template
+            name="acfaccordion"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'accordion',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'open' =&gt; 0,&#10;&#09;'multi_expand' =&gt; 0,&#10;&#09;'endpoint' =&gt; 0,&#10;]"
+            description="ACF accordion field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true" />
+        </context>
+    </template>
+
+    <template
+            name="acfclone"
+            value="[&#10;&#09;'key' =&gt; 'field_name_of_field',&#10;&#09;'label' =&gt; 'Name of Field',&#10;&#09;'name' =&gt; 'name_of_field',&#10;&#09;'type' =&gt; 'clone',&#10;&#09;'instructions' =&gt; '',&#10;&#09;'required' =&gt; 0,&#10;&#09;'conditional_logic' =&gt; 0,&#10;&#09;'wrapper' =&gt; [&#10;&#09;&#09;'width' =&gt; '',&#10;&#09;&#09;'class' =&gt; '',&#10;&#09;&#09;'id' =&gt; '',&#10;&#09;],&#10;&#09;'clone' =&gt; ['field_1234567890abc'], // use field keys or group keys&#10;&#09;'display' =&gt; 'seamless', // can use: group&#10;&#09;'layout' =&gt; 'block',&#10;&#09;'prefix_label' =&gt; 0,&#10;&#09;'prefix_name' =&gt; 0,&#10;]"
+            description="ACF clone field"
+            toReformat="false"
+            toShortenFQNames="true"
+    >
+        <context>
+            <option name="PHP" value="true" />
+        </context>
+    </template>
+
+</templateSet>
